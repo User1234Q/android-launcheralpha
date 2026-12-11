@@ -34,7 +34,7 @@ Because its Fast and Lightweight
  ```
 
 ### Windows
-'''
+```
 gradlew.bat :app:assembleDebug
-'''
+```
 
