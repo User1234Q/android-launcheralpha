@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Android Launcher</string>
+    <string name="battery_placeholder">Battery —%</string>
+    <string name="battery_percentage">Battery %1$d%%</string>
+    <string name="launcher_footer">Android %1$s  •  1.0.0-PreAlpha</string>
+</resources>
