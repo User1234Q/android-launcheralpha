@@ -1,4 +1,4 @@
-## '''android-launcheralpha''' is the Generic Open Source launcher for the low-end Devices
+## ```android-launcheralpha``` is the Generic Open Source launcher for the low-end Devices
 Because its Fast and Lightweight
 
 # Features
@@ -22,16 +22,16 @@ Because its Fast and Lightweight
 
  ## First Clone The Project repo
  
- '''
+ ```
  git clone https://github.com/User1234Q/android-launcheralpha.git
- '''
+ ```
 
 ## Then run the build
 
 ### Linux/MacOS
- '''
+ ```
  ./gradlew :app:assembleDebug
- '''
+ ```
 
 ### Windows
 '''
